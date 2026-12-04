@@ -1,0 +1,19 @@
+{
+ "version": 202612041917,
+ "built": "2026-12-04 19:17",
+ "code": {
+  "version": 202612041917,
+  "file": "knxvis-202612041917.tgz",
+  "sha256": "8fc8160183428488be720ee8788aa6d2697a030ac0330d36922d1d008d43ee7d",
+  "content": "5b4d08f454404deb2a053b414aaefd418c07191cbe98a53f9d19c28284aa43da",
+  "size": 49557
+ },
+ "configs": {
+  "935bf6929486ebb4bd07": {
+   "file": "configs/935bf6929486ebb4bd07.bin",
+   "sha256": "c45ddc04ff7be6f09ad7a8e3212859a32ec1af4a4c248ffefd6bcf47b7be9938",
+   "enc": "aes-256-cbc-pbkdf2",
+   "plain": "8ea777ec82068f766938f9f4b7ceeaf0ce8073c37d8a0bf09bc8b5e4b3c1be42"
+  }
+ }
+}
