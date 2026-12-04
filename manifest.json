@@ -1,12 +1,12 @@
 {
- "version": 202612041917,
- "built": "2026-12-04 19:17",
+ "version": 202612041951,
+ "built": "2026-12-04 19:51",
  "code": {
-  "version": 202612041917,
-  "file": "knxvis-202612041917.tgz",
-  "sha256": "8fc8160183428488be720ee8788aa6d2697a030ac0330d36922d1d008d43ee7d",
-  "content": "5b4d08f454404deb2a053b414aaefd418c07191cbe98a53f9d19c28284aa43da",
-  "size": 49557
+  "version": 202612041951,
+  "file": "knxvis-202612041951.tgz",
+  "sha256": "8992003b9d258d4d402d8a1aa3150afeba6fcb08957273b0fa9e60eb2d2e0664",
+  "content": "c68ca3f6f930098d312b7505970fb6fd112423af7486a44af361ecb24c912eea",
+  "size": 49778
  },
  "configs": {
   "935bf6929486ebb4bd07": {
