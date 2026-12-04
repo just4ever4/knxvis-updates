@@ -1,19 +1,19 @@
 {
- "version": 202612042250,
- "built": "2026-12-04 22:50",
+ "version": 202612042257,
+ "built": "2026-12-04 22:57",
  "code": {
-  "version": 202612042250,
-  "file": "knxvis-202612042250.tgz",
-  "sha256": "c3195376348bec12fd7883228a5765d9803d265974a2b92337370d798e6910ad",
-  "content": "c017bb9150af3af91f8dc21fecd49b045a02a1094ca07ca94e7998ead0c60ae1",
-  "size": 53654
+  "version": 202612042257,
+  "file": "knxvis-202612042257.tgz",
+  "sha256": "25f702c9ef393da6d59e7042928a3ac42062b20a66ae4d606daf8c7845a6d652",
+  "content": "a842a71bc5ab58355d1a5e61c96c5cff466d408dc0e69608a32b8fb49542a012",
+  "size": 54778
  },
  "configs": {
   "935bf6929486ebb4bd07": {
    "file": "configs/935bf6929486ebb4bd07.bin",
-   "sha256": "676069c4d4de0dacdd529c1896c58cfbe4667bdb527d5314205a032ad53d29ef",
+   "sha256": "d6073ae2b2c9c337b3d526db2db998e2a77d675e9e8e44f6601fdf7a4fb4703e",
    "enc": "aes-256-cbc-pbkdf2",
-   "plain": "f9d34337d6278b099be84d573ca985502a9c51825030e3646e02e40e62f0a9f7"
+   "plain": "22fe2d666199b909f49d2382676e758ed2f17039eae4a9d0e8ccfc089194148e"
   }
  }
 }
