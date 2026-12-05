@@ -1,6 +1,6 @@
 {
- "version": 202612051444,
- "built": "2026-12-05 14:44",
+ "version": 202612052050,
+ "built": "2026-12-05 20:50",
  "code": {
   "version": 202612051444,
   "file": "knxvis-202612051444.tgz",
@@ -11,9 +11,9 @@
  "configs": {
   "935bf6929486ebb4bd07": {
    "file": "configs/935bf6929486ebb4bd07.bin",
-   "sha256": "f97941a483f9611e20094e29b6695bf432442b19b34e3d87595db6926751b906",
+   "sha256": "fe08a6f500a31528c3ec4c20a44da390879a12fab4dbde638875a60006d0debc",
    "enc": "aes-256-cbc-pbkdf2",
-   "plain": "dbdbe27df02f61453e7232e25d4c4bcd95d0fd0260b66143052c550a8fa0e2a8"
+   "plain": "ec1124990e3a3a13122f5279e3d08e6fd76797edcc8d303fb6cfd9914fcee569"
   }
  }
 }
